@@ -1,1 +1,1 @@
-Nothing to see here yet! Please refer to issues or README.
+Nothing to see here yet! Please refer to [issues](https://github.com/dncrht/dummy/issues) or [README](https://github.com/dncrht/dummy/blob/master/README.md).
