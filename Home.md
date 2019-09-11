@@ -1,1 +1,1 @@
-Welcome to the dummy wiki!
+Nothing to see here yet! Please refer to issues or README.
